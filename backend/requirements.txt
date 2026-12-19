@@ -1,0 +1,7 @@
+Flask>=3.0,<4
+pyserial>=3.5
+opencv-python>=4.8
+numpy>=1.24
+cryptography>=42
+python-dotenv>=1.0
+waitress>=3.0

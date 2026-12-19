@@ -1,0 +1,7 @@
+data/evm.db*
+data/*.txt
+data/backups/
+data/models/*.onnx
+backend/.env
+backend/.venv/
+__pycache__/
